@@ -1,12 +1,12 @@
 name = "gmlewis/ray-tracer"
 
-version = "0.10.55"
+version = "0.10.56"
 
 import {
   "gmlewis/base64@0.16.15",
   "gmlewis/flate@0.37.0",
-  "gmlewis/fonts@0.20.0",
-  "gmlewis/gzip@0.34.21",
+  "gmlewis/fonts@0.21.0",
+  "gmlewis/gzip@0.35.0",
   "gmlewis/image@0.17.22",
   "gmlewis/io@0.23.22",
   "moonbit-community/toml@0.5.2",
