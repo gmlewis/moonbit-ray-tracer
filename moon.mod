@@ -1,6 +1,6 @@
 name = "gmlewis/ray-tracer"
 
-version = "0.10.57"
+version = "0.10.58"
 
 import {
   "gmlewis/base64@0.16.16",
