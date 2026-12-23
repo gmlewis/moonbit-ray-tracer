@@ -176,7 +176,9 @@ pub async fn load_gltf_file(path : String) -> Shape raise SceneParseError {
   }
 
   // Fallback to JSON
-  let json_str = bytes.to_string()
+  let json_str = @utf8.decode(bytes) catch {
+    e => raise SceneParseError("UTF-8 decode error: \{e}")
+  }
   let json_val = @json.parse(json_str) catch {
     e => raise SceneParseError("JSON parse error: \{e}")
   }
